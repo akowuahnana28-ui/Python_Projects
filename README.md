@@ -1,2 +1,2 @@
-# Python_tech_quiz
-A beginner-friendly Python quiz about technology.
+# Python_Projects
+My practical python projects.
