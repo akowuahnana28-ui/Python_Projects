@@ -40,10 +40,9 @@ pygame.init()
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Hold the Keep")
 clock = pygame.time.Clock()
-font = pygame.font.Font("assets/fonts/pixel.ttf", 24)
-small_font = pygame.font.Font("assets/fonts/pixel.ttf", 16)
-big_font = pygame.font.Font("assets/fonts/pixel.ttf", 48)
-
+font = pygame.font.SysFont(None, 24)
+small_font = pygame.font.SysFont(None, 16)
+big_font = pygame.font.SysFont(None, 48)
 
 def load(name):
     return pygame.image.load("assets/images/" + name).convert_alpha()
