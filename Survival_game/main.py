@@ -72,10 +72,10 @@ MONSTERS = {
     "ghost": {"image": load("ghost.png"), "speed": 0.8, "hp": 4, "size": 28},
     "boss": {"image": pygame.transform.scale(load("ghost.png"), (96, 96)), "speed": 0.7, "hp": 120, "size": 64},
 }
-hit_sound = sound("hit.ogg")
-hurt_sound = sound("thud.ogg")
-gem_sound = sound("coin.ogg")
-level_sound = sound("powerup.ogg")
+#hit_sound = sound("hit.ogg")
+#hurt_sound = sound("thud.ogg")
+#gem_sound = sound("coin.ogg")
+#level_sound = sound("powerup.ogg")
 
 courtyard = pygame.Rect(TILE, TILE, WIDTH - 2 * TILE, HEIGHT - 2 * TILE)
 background = pygame.Surface((WIDTH, HEIGHT))
